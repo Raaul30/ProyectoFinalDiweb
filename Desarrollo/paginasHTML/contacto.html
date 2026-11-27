@@ -4,7 +4,6 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
     <title>Contacto | PokeCards</title>
 
     <!-- Hoja de estilos externa principal -->
@@ -14,222 +13,152 @@
 
     <!-- Iconos -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
-
-    <!-- Estilos internos -->
-    <style>
-        h2 {
-            font-size: 22px;
-            margin-bottom: 12px;
-        }
-
-        p {
-            line-height: 1.6;
-            margin-bottom: 18px;
-        }
-
-        table {
-            width: 100%;
-            border-collapse: collapse;
-            margin-bottom: 30px;
-        }
-
-        th, td {
-            border: 1px solid #d5cfe0;
-            padding: 12px;
-            text-align: left;
-        }
-
-        th {
-            background-color: #261a3c;
-            color: #ffffff;
-        }
-
-        section {
-            margin-bottom: 35px;
-        }
-    </style>
 </head>
 
 <body>
 
-    <!-- Estilo directo en la barra superior -->
-    <div class="top-bar" style="letter-spacing: 1px; font-size: 10px;">
+    <!-- BARRA SUPERIOR -->
+    <div class="top-bar top-bar--spaced">
         EL SIGUIENTE HALLAZGO DE TU COLECCIÓN
     </div>
 
     <!-- CABECERA -->
     <header class="header">
-
-        <div class="header-left">
-            <a href="inicio.html" class="logo">
-                <img src="../logo/logoSinFondo.png" alt="PokeCards">
+        <div>
+            <a href="inicio.html" class="header__logo">
+                <img src="../logo/logoSinFondo.png" alt="PokeCards" class="header__logo-img">
                 <span>PokeCards</span>
             </a>
         </div>
 
-        <div class="header-title">
-            <h1>Contacto</h1>
+        <div class="header__title-wrap">
+            <h1 class="header__title">Contacto</h1>
         </div>
 
-        <div class="header-actions">
-
-            <button aria-label="Buscar">
+        <div class="header__actions">
+            <button type="button" class="header__action-btn" aria-label="Buscar">
                 <i class="fa-solid fa-magnifying-glass"></i>
             </button>
-
-            <a href="cuenta.html" aria-label="Mi cuenta">
+            <a href="cuenta.html" class="header__action-btn" aria-label="Mi cuenta">
                 <i class="fa-regular fa-user"></i>
             </a>
-
-            <a href="carrito.html" class="cart" aria-label="Carrito">
+            <a href="carrito.html" class="header__action-btn header__cart" aria-label="Carrito">
                 <i class="fa-solid fa-bag-shopping"></i>
-                <span class="cart-count">0</span>
+                <span class="header__cart-count">0</span>
             </a>
-
         </div>
-
     </header>
 
-    <!-- NAVEGACIÓN -->
+    <!-- NAVEGACIÓN (BEM) -->
     <nav class="navbar">
-
-        <button class="menu-toggle" aria-label="Abrir menú">
-            <i class="fa-solid fa-bars"></i>
-        </button>
-
-        <ul class="nav-links">
-            <li><a href="inicio.html">Inicio</a></li>
-            <li><a href="cartas.html">Cartas</a></li>
-            <li><a href="productosSellados.html">Productos sellados</a></li>
-            <li><a href="colecciones.html">Colecciones / Expansiones</a></li>
-            <li><a href="objetos.html">Objetos Coleccionables</a></li>
-            <li><a href="ofertas.html">Ofertas</a></li>
-            <li><a href="novedades.html">Novedades</a></li>
-            <li><a href="contacto.html" class="active">Contacto</a></li>
+        <ul class="navbar__list">
+            <li><a href="inicio.html" class="navbar__link">Inicio</a></li>
+            <li><a href="cartas.html" class="navbar__link">Cartas</a></li>
+            <li><a href="productosSellados.html" class="navbar__link">Productos sellados</a></li>
+            <li><a href="colecciones.html" class="navbar__link">Colecciones / Expansiones</a></li>
+            <li><a href="objetos.html" class="navbar__link">Objetos Coleccionables</a></li>
+            <li><a href="ofertas.html" class="navbar__link">Ofertas</a></li>
+            <li><a href="novedades.html" class="navbar__link">Novedades</a></li>
+            <li><a href="contacto.html" class="navbar__link navbar__link--active">Contacto</a></li>
         </ul>
-
     </nav>
 
     <!-- CONTENIDO -->
     <main class="main-content">
 
-        <div class="contact-layout">
+        <!-- SECCIÓN 1: TABLA DE SOPORTE ONLINE -->
+        <section class="contact-section" aria-labelledby="titulo-soporte">
+            <h2 class="section-title" id="titulo-soporte">Canales de soporte online y tiempos de respuesta</h2>
+            <p class="highlight-box">
+                Como tienda online, gestionamos todas tus consultas de forma digital. Elige el
+                departamento adecuado según tu consulta para recibir una respuesta más rápida:
+            </p>
 
-            <!-- ZONA PRINCIPAL DE CONTENIDOS -->
-            <div class="contact-main-column">
+            <table class="data-table">
+                <thead>
+                    <tr>
+                        <th colspan="4" class="data-table__th data-table__th--center">
+                            Atención al Coleccionista Online · PokeCards
+                        </th>
+                    </tr>
+                    <tr>
+                        <th class="data-table__th">Departamento</th>
+                        <th class="data-table__th">Tipo de consulta</th>
+                        <th class="data-table__th">Canal de contacto</th>
+                        <th class="data-table__th">Tiempo medio de respuesta</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td rowspan="2" class="data-table__td">Pedidos y Envíos</td>
+                        <td class="data-table__td">Seguimiento de paquetes e incidencias de transporte</td>
+                        <td class="data-table__td">pedidos@pokecards.es</td>
+                        <td class="data-table__td">Menos de 4 horas</td>
+                    </tr>
+                    <tr>
+                        <td class="data-table__td">Modificación de dirección o cancelaciones</td>
+                        <td class="data-table__td">WhatsApp Soporte</td>
+                        <td class="data-table__td">Menos de 1 hora</td>
+                    </tr>
+                    <tr>
+                        <td class="data-table__td">Devoluciones</td>
+                        <td class="data-table__td">Gestión de garantías en productos sellados</td>
+                        <td class="data-table__td">soporte@pokecards.es</td>
+                        <td class="data-table__td">24 horas laborables</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
 
-                <!-- SECCIÓN 1: TABLA DE SOPORTE ONLINE -->
-                <section class="contact-card" aria-labelledby="titulo-soporte">
-                    <h2 id="titulo-soporte">Canales de soporte online y tiempos de respuesta</h2>
-                    <!-- 1. Estilo directo en párrafo destacado -->
-                    <p style="background-color: #ede8f7; color: #261a3c; padding: 12px; border-radius: 6px;">
-                        Como tienda online, gestionamos todas tus consultas de forma digital. Elige el
-                        departamento adecuado según tu consulta para recibir una respuesta más rápida:
-                    </p>
+        <!-- SECCIÓN 2: VÍDEO EXPLICATIVO -->
+        <section class="contact-section" aria-labelledby="titulo-video">
+            <h2 class="section-title" id="titulo-video">Cómo enviamos y protegemos tus cartas</h2>
+            <p class="section-text">
+                Conoce los estándares oficiales de Pokémon TCG y descubre cómo preparamos y protegemos cada
+                carta individual (fundas <em>penny sleeve</em> y <em>toploader</em> rígido) antes de enviarla a
+                tu domicilio.
+            </p>
 
-                    <table class="support-table">
-                        <thead>
-                            <tr>
-                                <!-- Estilo directo para centrar el encabezado principal de la tabla -->
-                                <th colspan="4" style="text-align: center; font-size: 16px;">
-                                    Atención al Coleccionista Online · PokeCards
-                                </th>
-                            </tr>
-                            <tr>
-                                <th>Departamento</th>
-                                <th>Tipo de consulta</th>
-                                <th>Canal de contacto</th>
-                                <th>Tiempo medio de respuesta</th>
-                            </tr>
-                        </thead>
-                        <tbody>
-                            <tr>
-                                <td rowspan="2">Pedidos y Envíos</td>
-                                <td>Seguimiento de paquetes e incidencias de transporte</td>
-                                <td>pedidos@pokecards.es</td>
-                                <td>Menos de 4 horas</td>
-                            </tr>
-                            <tr>
-                                <td>Modificación de dirección o cancelaciones</td>
-                                <td>WhatsApp Soporte</td>
-                                <td>Menos de 1 hora</td>
-                            </tr>
-                            <tr>
-                                <td>Devoluciones</td>
-                                <td>Gestión de garantías en productos sellados</td>
-                                <td>soporte@pokecards.es</td>
-                                <td>24 horas laborables</td>
-                            </tr>
-                        </tbody>
-                    </table>
-                </section>
-
-                <!-- Video explicativo iframe -->
-                <section class="contact-card" aria-labelledby="titulo-video">
-                    <h2 id="titulo-video">Cómo enviamos y protegemos tus cartas</h2>
-                    <p>
-                        Conoce los estándares oficiales de Pokémon TCG y descubre cómo preparamos y protegemos cada
-                        carta individual (fundas <em>penny sleeve</em> y <em>toploader</em> rígido) antes de enviarla a
-                        tu domicilio.
-                    </p>
-
-                    <div class="video-wrapper">
-                        <iframe src="https://www.youtube.com/embed/QZCgMlZhGQc" width="600" height="340"
-                            title="Vídeo sobre el Juego de Cartas Coleccionables Pokémon"
-                            referrerpolicy="strict-origin-when-cross-origin"
-                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-                            allowfullscreen loading="lazy">
-                        </iframe>
-                    </div>
-                </section>
-
+            <div class="video-wrapper">
+                <iframe src="https://www.youtube.com/embed/QZCgMlZhGQc" width="600" height="340"
+                    title="Vídeo sobre el Juego de Cartas Coleccionables Pokémon"
+                    referrerpolicy="strict-origin-when-cross-origin"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                    allowfullscreen loading="lazy">
+                </iframe>
             </div>
+        </section>
 
-        </div>
     </main>
 
     <!-- FOOTER -->
     <footer class="footer">
+        <div class="footer__main">
+            <a href="inicio.html" class="footer__logo">PokeCards</a>
 
-        <div class="footer-main">
-
-            <a href="inicio.html" class="footer-logo">
-                PokeCards
-            </a>
-
-            <div class="footer-links">
-                <a href="envios.html">Envíos y devoluciones</a>
-                <span>·</span>
-                <a href="condiciones.html">Condiciones de compra</a>
-                <span>·</span>
-                <a href="privacidad.html">Privacidad</a>
+            <div class="footer__links">
+                <a href="envios.html" class="footer__link">Envíos y devoluciones</a>
+                <span class="footer__separator">·</span>
+                <a href="condiciones.html" class="footer__link">Condiciones de compra</a>
+                <span class="footer__separator">·</span>
+                <a href="privacidad.html" class="footer__link">Privacidad</a>
             </div>
 
-            <span class="catalog-label">
-                PokeCards
-            </span>
-
+            <span class="footer__label">PokeCards</span>
         </div>
 
-        <div class="footer-bottom">
-
-            <div class="contact-info">
-                <i class="fa-regular fa-comment"></i>
-                <span style="font-style: italic;">
+        <div class="footer__bottom">
+            <div class="footer__contact">
+                <i class="fa-regular fa-comment footer__contact-icon"></i>
+                <span class="footer__contact-text--italic">
                     Contacto · correo, teléfono y dirección pendientes de definir
                 </span>
             </div>
-
-            <span class="copyright">
-                © PokeCards
-            </span>
-
+            <span class="footer__copyright">© PokeCards</span>
         </div>
-
     </footer>
 
     <script src="js/main.js"></script>
-
 </body>
 
 </html>
