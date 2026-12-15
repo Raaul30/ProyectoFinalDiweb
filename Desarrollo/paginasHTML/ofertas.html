@@ -11,6 +11,9 @@
     <!-- Diseño Oscuro -->
     <link rel="alternate stylesheet" href="oscuro.css" title="Diseño oscuro">
 
+    <!-- Tipografía de la guía de estilos -->
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&amp;display=swap">
+
     <!-- Iconos -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
 </head>
@@ -52,14 +55,14 @@
     <!-- NAVEGACIÓN (BEM) -->
     <nav class="navbar">
         <ul class="navbar__list">
-            <li><a href="inicio.html" class="navbar__link">Inicio</a></li>
-            <li><a href="cartas.html" class="navbar__link">Cartas</a></li>
-            <li><a href="productosSellados.html" class="navbar__link">Productos sellados</a></li>
-            <li><a href="colecciones.html" class="navbar__link">Colecciones / Expansiones</a></li>
-            <li><a href="objetos.html" class="navbar__link">Objetos Coleccionables</a></li>
-            <li><a href="ofertas.html" class="navbar__link navbar__link--active">Ofertas</a></li>
-            <li><a href="novedades.html" class="navbar__link">Novedades</a></li>
-            <li><a href="contacto.html" class="navbar__link">Contacto</a></li>
+            <li class="navbar__item"><a href="inicio.html" class="navbar__link">Inicio</a></li>
+            <li class="navbar__item"><a href="cartas.html" class="navbar__link">Cartas</a></li>
+            <li class="navbar__item"><a href="productosSellados.html" class="navbar__link">Productos sellados</a></li>
+            <li class="navbar__item"><a href="colecciones.html" class="navbar__link">Colecciones / Expansiones</a></li>
+            <li class="navbar__item"><a href="objetos.html" class="navbar__link">Objetos Coleccionables</a></li>
+            <li class="navbar__item"><a href="ofertas.html" class="navbar__link navbar__link--active">Ofertas</a></li>
+            <li class="navbar__item"><a href="novedades.html" class="navbar__link">Novedades</a></li>
+            <li class="navbar__item"><a href="contacto.html" class="navbar__link">Contacto</a></li>
         </ul>
     </nav>
 
@@ -93,7 +96,7 @@
         </section>
 
         <!-- CUADRÍCULA DE PRODUCTOS EN OFERTA (BEM) -->
-        <section class="products-grid products-grid--auto">
+        <section class="products-grid">
 
             <!-- Producto 1 -->
             <article class="product-card product-card--offer" data-category="sellado">
@@ -156,7 +159,7 @@
             <article class="product-card product-card--offer" data-category="accesorios">
                 <span class="product-card__badge">-40%</span>
                 <div class="product-card__media">
-                    <img class="product-card__image" src="../img/objetos/album-pikachu.png" alt="Álbum Ultra Pro 9 bolsillos">
+                    <img class="product-card__image" src="../imagenes/album-pikachu.png" alt="Álbum Ultra Pro 9 bolsillos">
                 </div>
                 <div class="product-card__body">
                     <span class="product-card__category">Objetos Coleccionables</span>
@@ -175,7 +178,7 @@
             <article class="product-card product-card--offer" data-category="cartas">
                 <span class="product-card__badge">-20%</span>
                 <div class="product-card__media">
-                    <img class="product-card__image" src="../img/cartas/mewtwo-vstar.png" alt="Mewtwo VSTAR">
+                    <img class="product-card__image" src="../imagenes/mewtwo-vstar.png" alt="Mewtwo VSTAR">
                 </div>
                 <div class="product-card__body">
                     <span class="product-card__category">Carta Suelta · Near Mint</span>
@@ -194,7 +197,7 @@
             <article class="product-card product-card--offer" data-category="sellado">
                 <span class="product-card__badge">-18%</span>
                 <div class="product-card__media">
-                    <img class="product-card__image" src="../img/productos/booster-bundle-151.png" alt="Booster Bundle Pokémon 151">
+                    <img class="product-card__image" src="../imagenes/booster-bundle-151.png" alt="Booster Bundle Pokémon 151">
                 </div>
                 <div class="product-card__body">
                     <span class="product-card__category">Producto Sellado</span>
@@ -237,7 +240,10 @@
             <span class="footer__copyright">© PokeCards</span>
         </div>
     </footer>
+<<<<<<< HEAD
+=======
 
+>>>>>>> eecb012c96e735f84ec9569111045e1a01b64c85
 </body>
 
 </html>
